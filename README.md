@@ -23,17 +23,17 @@ Other proposals include [React’s `act()` warnings](https://github.com/react/re
 **[LiveStyleSync](https://github.com/Artyx71/livestylesync) · CSS tooling**  
 Edit a style in the browser, write it back to source and export a Playwright regression test. [Try the responsive layout challenge →](https://artyx71.github.io/Artyx71/lab.html#css)
 
-**[ARTYX](https://artyx71.github.io/ARTYX/) · Interactive WebGL portfolio**  
-Dive past a humpback whale, enter a shipwreck or follow the seafloor to 115 metres. [Showreel](https://artyx71.github.io/ARTYX/work/artyx/#showreel-heading) · [Source](https://github.com/Artyx71/ARTYX)
+**[ARTYX · Watch the 48-second dive](https://artyx71.github.io/ARTYX/work/artyx/#showreel-heading) · WebGL portfolio**  
+Dive past a humpback whale, enter a shipwreck or follow the seafloor to 115 metres. [Interactive dive](https://artyx71.github.io/ARTYX/) · [Source](https://github.com/Artyx71/ARTYX)
 
-| [![Humpback whale under the ice](https://raw.githubusercontent.com/Artyx71/ARTYX/main/docs/readme-media/whale-after.webp)](https://artyx71.github.io/ARTYX/) | [![Research vessel](https://raw.githubusercontent.com/Artyx71/ARTYX/main/docs/readme-media/ship-after.webp)](https://artyx71.github.io/ARTYX/) | [![The rift](https://raw.githubusercontent.com/Artyx71/ARTYX/main/docs/readme-media/rift-after.webp)](https://artyx71.github.io/ARTYX/) |
+| [![Humpback whale under the ice](https://raw.githubusercontent.com/Artyx71/ARTYX/main/docs/readme-media/whale-after.webp)](https://artyx71.github.io/ARTYX/work/artyx/#showreel-heading) | [![Research vessel](https://raw.githubusercontent.com/Artyx71/ARTYX/main/docs/readme-media/ship-after.webp)](https://artyx71.github.io/ARTYX/work/artyx/#showreel-heading) | [![The rift](https://raw.githubusercontent.com/Artyx71/ARTYX/main/docs/readme-media/rift-after.webp)](https://artyx71.github.io/ARTYX/work/artyx/#showreel-heading) |
 | :---: | :---: | :---: |
 | 10 m · Ice shelf | 43 m · Shipwreck | 115 m · Rift |
 
 **[ByteDojo](https://github.com/Artyx71/ByteDojo) · Browser terminal**  
 Practice Vim, Git and shell navigation in a simulated filesystem. [Play the first five Vim moves →](https://artyx71.github.io/Artyx71/lab.html#vim)
 
-**[RustTranslate](https://github.com/Artyx71/RustTranslate) · Technical publishing**  
+**[RustTranslate](https://github.com/Artyx71/RustTranslate) · [Читать книгу на русском](https://artyx71.github.io/RustTranslate/book/introduction/)**  
 I built a searchable, 111-page Russian edition of *The Rust Programming Language* with local reading progress and upstream change tracking, drawing on the [rust-lang-ru translation](https://github.com/rust-lang-ru/book).
 
 **[Bridge](https://github.com/Artyx71/Bridge) · Developer workflow**  
