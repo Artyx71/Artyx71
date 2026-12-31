@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Андрей Габараев · Две задачи в браузере</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10181d;color:#eef6f5;font:16px/1.55 system-ui,sans-serif}main{max-width:1000px;margin:auto;padding:28px 5% 60px}nav,footer,.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}nav,footer{justify-content:space-between}a{color:#86e5ce;text-underline-offset:4px}h1,h2{line-height:1.13;letter-spacing:-.04em;margin:.42em 0}h1{font-size:clamp(34px,6vw,64px)}h2{font-size:clamp(26px,4vw,36px)}p{max-width:68ch;color:#b8cbd0}small,.tag,code,pre,output{font:14px/1.6 ui-monospace,monospace}.tag{color:#8ce5ce;letter-spacing:.1em}section{border-top:1px solid #405057;margin:42px 0;padding-top:32px;scroll-margin:15px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}.box{padding:20px;border:1px solid #35484f;border-radius:16px;background:#17242b;min-width:0}button{background:#20323b;color:#eff;border:1px solid #51656e;cursor:pointer;font:inherit;padding:10px 15px;border-radius:9px}button:hover,button[aria-pressed=true]{background:#92edce;color:#0f2324}button:focus-visible,a:focus-visible,.box:focus-visible{outline:3px solid #ffbd74;outline-offset:4px}.cards{display:flex;flex-direction:column;gap:var(--space);margin:16px 0}.cards span{border-radius:8px;background:#d6e4ed;color:#152630;padding:12px;font-weight:600}.cards span+span{background:#a2c6de}output{color:#ffb891}output.ok{color:#92edce}pre{background:#0b141a;padding:14px;white-space:pre-wrap;overflow-wrap:anywhere;border-radius:10px}#vim button{min-width:46px;font:18px monospace}mark{color:#081917;background:#90eccd}#task{font-size:20px;font-weight:600}footer{border-top:1px solid #405057;padding-top:24px}@media(max-width:640px){.grid{grid-template-columns:1fr}.box{padding:15px}main{padding-top:18px}}
+</style>
+<main><nav><strong>Андрей Габараев</strong><a href="https://github.com/Artyx71">GitHub ↗</a></nav>
+<h1>Две задачи в браузере</h1>
+<p>Выбери исправление для адаптивной вёрстки или пройди пять шагов в редакторе. Обе мини-демонстрации работают локально в браузере.</p>
+<div class="row"><a href="#css">01 · LiveStyleSync</a><a href="#vim">02 · ByteDojo</a></div>
+<section id="css"><div class="tag">01 / LIVESTYLESYNC</div>
+<h2>Исправь отступ и сохрани десктоп</h2>
+<p>На телефоне между карточками должно быть 16 px. На широком экране уже есть нужные 24 px. Попробуй оба исправления и посмотри, какое пройдёт две проверки.</p>
+<div class="row" id="variants"><button aria-pressed="true">Исходный CSS</button><button aria-pressed="false">16 px везде</button><button aria-pressed="false">16 px до 600 px</button></div>
+<pre id="rule"></pre>
+<div class="grid" aria-live="polite">
+<div class="box"><small>390 px · цель 16 px</small><div class="cards"><span>Обзор</span><span>Активность</span></div><output></output></div>
+<div class="box"><small>1280 px · контроль 24 px</small><div class="cards"><span>Обзор</span><span>Активность</span></div><output></output></div></div>
+<p id="verdict" aria-live="polite"></p>
+<p>Ширины здесь заданы как два сценария. Карточки показаны схематично, расстояния измеряются по реальным границам DOM. В полной версии можно сравнить экран с PNG и выгрузить тест Playwright.</p>
+<a href="https://github.com/Artyx71/livestylesync#try-the-demo">Запустить полный пример с Vite ↗</a></section>
+<section id="vim"><div class="tag">02 / BYTEDOJO</div>
+<h2>Пройди пять движений Vim</h2>
+<p>Нажимай кнопки или переведи фокус на редактор и используй клавиатуру. Упражнение повторяет первый сценарий ByteDojo. Здесь показаны только команды этого урока.</p>
+<div class="box" tabindex="0" role="group" aria-label="Тренажёр Vim" id="editor">
+<small id="counter"></small><div id="task" aria-live="polite"></div><pre id="lines"></pre>
+<div class="row" id="keys"><button>$</button><button>0</button><button>^</button><button>j</button><button>k</button><button>g</button></div>
+<p id="feedback" aria-live="polite"></p></div>
+<div class="row" style="margin-top:16px"><button id="restart">Сначала</button><a href="https://github.com/Artyx71/ByteDojo/blob/master/src/mocks/scenarios.ts">Код сценариев ↗</a></div>
+</section>
+<footer><a href="https://artyx71.github.io/ARTYX/resume/">Резюме</a><a href="https://artyx71.github.io/ARTYX/">Портфолио</a><a href="https://t.me/artyx71">Telegram</a></footer></main>
+<script>
+const $=id=>document.getElementById(id);
+const variants=[...$('variants').children];
+function setMode(m){
+ variants.forEach((b,i)=>b.setAttribute('aria-pressed',String(m===i)));
+ $('rule').textContent=['.cards { gap: 24px }','.cards { gap: 16px }','.cards { gap: 24px }\n@media (max-width: 600px) {\n  .cards { gap: 16px }\n}'][m];
+ let count=0;
+ document.querySelectorAll('.cards').forEach((el,i)=>{
+ el.style.setProperty('--space',((m===1||m===2&&!i)?16:24)+'px');
+ const [a,b]=[...el.children].map(x=>x.getBoundingClientRect());
+ const gap=Math.round(b.top-a.bottom),ok=gap===[16,24][i],o=el.nextElementSibling;
+ if(ok)count++;
+ o.className=ok?'ok':'';o.textContent=gap+' px · '+(ok?'пройдено':'ошибка')});
+ $('verdict').textContent=count+'/2 · '+['На телефоне лишние 8 px.','Телефон исправлен, но на десктопе потеряны 8 px.','Обе ширины прошли проверку.'][m];
+}
+variants.forEach((b,i)=>b.onclick=()=>setMode(i));setMode(0);
+const rows=['const pace = 1','let step = 0','step += pace'],accept=[['$'],['0','^'],['j'],['k'],['gg']],tasks=['В конец строки','В начало строки','На строку вниз','На строку вверх','На первую строку файла','Готово! Все пять шагов пройдены.'];
+let step,g;
+function draw(note){
+ $('counter').textContent=step+' / 5';$('task').textContent=tasks[step];$('feedback').textContent=note;
+ $('lines').replaceChildren();const at=[1,1,1,2,1,0][step];
+ rows.forEach((s,i)=>{const col=step===1?s.length-1:step===0?4:0;
+ $('lines').append((i+1)+'   ');if(i===at){const mark=document.createElement('mark');mark.textContent=s[col];$('lines').append(s.slice(0,col),mark,s.slice(col+1))}else $('lines').append(s);$('lines').append('\n')});
+}
+function key(k){
+ if(step===5)return;
+ if(step===4&&k==='g'&&!g){g=true;draw('g … нажми g ещё раз');return}
+ const cmd=g?'g'+k:k;g=false;
+ if(accept[step].includes(cmd)){step++;draw('Верно · '+cmd)}else draw('Попробуй '+accept[step].join(' или '));
+}
+for(const b of $('keys').children)b.onclick=()=>key(b.textContent);
+$('editor').onkeydown=e=>{if(!e.ctrlKey&&!e.metaKey&&!e.altKey&&['$','0','^','j','k','g'].includes(e.key)){e.preventDefault();key(e.key)}};
+$('restart').onclick=()=>{step=0;g=false;draw('Подсказка · $ перемещает курсор в конец строки.');$('editor').focus()};
+step=0;g=false;draw('Подсказка · $ перемещает курсор в конец строки.');
+</script></html>
