@@ -3,9 +3,19 @@
 **Frontend Engineer · React · TypeScript · Next.js**  
 Open to remote roles · [Резюме](https://artyx71.github.io/ARTYX/resume/) · [Résumé](https://artyx71.github.io/ARTYX/en/resume/) · [Telegram](https://t.me/artyx71)
 
-I build real-time web applications and developer tools. My production work spans scheduling and audio features for SaaS, Electron kiosks and payment terminal integrations over JSON-RPC.
+I build React and TypeScript interfaces for real-time applications. My production work includes SaaS scheduling and audio features, Electron kiosks and payment terminal integrations over JSON-RPC.
+
+In my own projects, I integrate AI into [learning tools](https://github.com/Artyx71/educatioHarness) and build [checks for coding agents](https://github.com/Artyx71/Bridge).
 
 **[Try two browser demos](https://artyx71.github.io/Artyx71/lab.html)** · **[Engineering notes 🇷🇺](https://github.com/Artyx71/Artyx71/blob/main/CASES.md)** · **[Project directory](https://github.com/Artyx71/Artyx71/blob/main/PROJECTS.md)**
+
+## AI in my projects
+
+**[educatioHarness](https://github.com/Artyx71/educatioHarness) · React, TypeScript, Tauri**  
+Learners can turn a goal into a study plan, practice a topic and get feedback on their answers. I integrated the OpenAI Responses API and Codex SDK, streamed responses and validated each result with Zod before passing it to the UI. [See the integration →](https://github.com/Artyx71/educatioHarness/blob/master/agent-runtime/src/main.ts)
+
+**[Bridge](https://github.com/Artyx71/Bridge) · TypeScript, Codex CLI, SQLite**  
+I built a dashboard to track coding agents across isolated Git worktrees and resume interrupted tasks. When a QA agent reports success, the runner checks the evidence from the required commands before accepting the result. [See the verification logic →](https://github.com/Artyx71/Bridge/blob/main/src/runner.ts#L117)
 
 ## Open source
 
@@ -36,9 +46,6 @@ Practice Vim, Git and shell navigation in a simulated filesystem. [Play the firs
 
 **[RustTranslate](https://github.com/Artyx71/RustTranslate) · [Читать книгу на русском](https://artyx71.github.io/RustTranslate/book/introduction/)**  
 I built a searchable, 111-page Russian edition of *The Rust Programming Language* with local reading progress and upstream change tracking, drawing on the [rust-lang-ru translation](https://github.com/rust-lang-ru/book).
-
-**[Bridge](https://github.com/Artyx71/Bridge) · Developer workflow**  
-A local dashboard for coding tasks with isolated Git worktrees, review checkpoints and recovery after interruption.
 
 **EIRONA · Private project**  
 I’m building an Ossetian language course with interactive lessons, spaced review and progress recovery using React, TypeScript and Rust.
