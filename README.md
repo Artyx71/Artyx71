@@ -21,7 +21,8 @@ Other proposals include [React’s `act()` warnings](https://github.com/react/re
 ## Selected work
 
 **[LiveStyleSync](https://github.com/Artyx71/livestylesync) · CSS tooling**  
-Edit a style in the browser, write it back to source and export a Playwright regression test. [Try the responsive layout challenge →](https://artyx71.github.io/Artyx71/lab.html#css)
+Edit a style in the browser, write it back to source and export a Playwright regression test.  
+[How I built the Vite plugin · Habr, RU](https://habr.com/ru/articles/1041454/) · [Try the responsive layout challenge →](https://artyx71.github.io/Artyx71/lab.html#css)
 
 **[ARTYX · Watch the 48-second dive](https://artyx71.github.io/ARTYX/work/artyx/#showreel-heading) · WebGL portfolio**  
 Dive past a humpback whale, enter a shipwreck or follow the seafloor to 115 metres. [Interactive dive](https://artyx71.github.io/ARTYX/) · [Source](https://github.com/Artyx71/ARTYX)
