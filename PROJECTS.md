@@ -11,7 +11,7 @@ Start with [the two browser exercises](https://artyx71.github.io/Artyx71/lab.htm
 | [livestylesync](https://github.com/Artyx71/livestylesync) | [Change a CSS gap](https://artyx71.github.io/Artyx71/lab.html#css), then inspect the exported Playwright test workflow. |
 | [ByteDojo](https://github.com/Artyx71/ByteDojo) | [Try the first Vim lesson](https://artyx71.github.io/Artyx71/lab.html#vim) or explore the browser terminal. |
 | [DomVisDiff](https://github.com/Artyx71/DomVisDiff) | Compare screenshot pixels and inspect structured DOM changes in a Chrome extension. |
-| [Bridge](https://github.com/Artyx71/Bridge) | Track a coding task across isolated Git worktrees, review and recovery in SQLite. |
+| [Bridge](https://github.com/Artyx71/Bridge) | Orchestrate Codex agents in isolated Git worktrees and verify QA results against command output. |
 | [lazypipe](https://github.com/Artyx71/lazypipe) | Navigate GitHub Actions and GitLab CI logs from a Rust terminal dashboard. |
 | [next-frontend-template](https://github.com/Artyx71/next-frontend-template) | Explore the Next.js App Router, Zod forms and Zustand state setup. |
 
@@ -32,7 +32,7 @@ Start with [the two browser exercises](https://artyx71.github.io/Artyx71/lab.htm
 | Project | What to explore |
 | --- | --- |
 | [RustTranslate](https://github.com/Artyx71/RustTranslate) | Read the Russian edition of The Rust Programming Language or inspect the upstream change detector. |
-| [educatioHarness](https://github.com/Artyx71/educatioHarness) | [See the dashboard](https://github.com/Artyx71/educatioHarness#readme) for a local Tauri, React and SQLite study workspace. |
+| [educatioHarness](https://github.com/Artyx71/educatioHarness) | [See the dashboard](https://github.com/Artyx71/educatioHarness#readme) for a React and Tauri tutor with AI-generated study plans, practice and feedback. [OpenAI and Codex integration](https://github.com/Artyx71/educatioHarness/blob/master/agent-runtime/src/main.ts) |
 | [career-template](https://github.com/Artyx71/career-template) | Track applications and follow-ups in a local Python application. |
 | [nvim-dotfiles](https://github.com/Artyx71/nvim-dotfiles) | Compare the current minimal Neovim setup with previous configurations. |
 | [tmux-dotfiles](https://github.com/Artyx71/tmux-dotfiles) | Use the same navigation keys across tmux panes and Neovim splits. |
