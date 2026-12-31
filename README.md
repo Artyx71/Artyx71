@@ -1,34 +1,43 @@
 # Andrey Gabaraev
 
-**Frontend Engineer · React, TypeScript, Next.js**  
-Open to remote roles · [Резюме](https://artyx71.github.io/ARTYX/resume/) · [Portfolio](https://artyx71.github.io/ARTYX/) · [Telegram](https://t.me/artyx71)
+**Frontend Engineer · React · TypeScript · Next.js**  
+Open to remote roles · [Резюме](https://artyx71.github.io/ARTYX/resume/) · [Résumé](https://artyx71.github.io/ARTYX/en/resume/) · [Telegram](https://t.me/artyx71)
 
-I build real-time web applications and tools for frontend developers. My production work includes scheduling and audio features for SaaS, Electron kiosks and payment terminal integrations over JSON-RPC.
+I build real-time web applications and developer tools. My production work spans scheduling and audio features for SaaS, Electron kiosks and payment terminal integrations over JSON-RPC.
 
-## Accepted open-source contributions
+**[Try two browser demos](https://artyx71.github.io/Artyx71/lab.html)** · **[Engineering notes 🇷🇺](https://github.com/Artyx71/Artyx71/blob/main/CASES.md)** · **[Project directory](https://github.com/Artyx71/Artyx71/blob/main/PROJECTS.md)**
 
-| Project | What I fixed |
+## Open source
+
+| Accepted changes | What I fixed |
 | --- | --- |
-| [BlockNote #3316](https://github.com/TypeCellOS/BlockNote/pull/3316) | Preserved text when a user adds a link to part of a selection in the React editor. |
-| [curl #23884](https://github.com/curl/curl/commit/3f684481b82e3f7ccbf61f79afb96fb4f0c67b60) | Fixed how curl detects the end of HTTP response headers and added regression tests. |
-| [Neovim #42768](https://github.com/neovim/neovim/pull/42768) | Fixed iterator operations that dropped `false` values in `peek()` and `skip(predicate)`. |
-| [libgit2 #7474](https://github.com/libgit2/libgit2/pull/7474) | Added a check that rejects repositories without a working directory during submodule setup. |
+| [BlockNote](https://github.com/TypeCellOS/BlockNote/pull/3316) | Preserved surrounding text and formatting when editing part of a link in React. |
+| [Neovim](https://github.com/neovim/neovim/pull/42768) | Kept iterators from treating `false` as the end of a sequence. |
+| [curl](https://github.com/curl/curl/commit/3f684481b82e3f7ccbf61f79afb96fb4f0c67b60) | Fixed HTTP header termination checks and added regression tests. |
+| [libgit2](https://github.com/libgit2/libgit2/pull/7474) | Added a missing working-directory check during submodule setup. |
 
-**Open pull requests** · [React #38166](https://github.com/react/react/pull/38166) fixes a false warning about an unawaited `act()` call when Zone.js batches microtasks. [VueUse #5712](https://github.com/vueuse/vueuse/pull/5712) pauses `useIntervalFn` when the interval drops to zero or below and resumes it when positive.
+Other proposals include [React’s `act()` warnings](https://github.com/react/react/pull/38166), [VueUse timers](https://github.com/vueuse/vueuse/pull/5712) and [Next.js font styles](https://github.com/vercel/next.js/pull/96350). [All 18 PRs and their status →](https://github.com/Artyx71/Artyx71/blob/main/CONTRIBUTIONS.md)
 
 ## Selected work
 
-**[LiveStyleSync](https://github.com/Artyx71/livestylesync) · Developer tools**  
-Select an element in the browser, edit its styles and see the change in your source file. The overlay inspects the DOM and CSSOM, sends edits over WebSocket and uses hot reload to show the result.
+**[LiveStyleSync](https://github.com/Artyx71/livestylesync) · CSS tooling**  
+Edit a style in the browser, write it back to source and export a Playwright regression test. [Try the responsive layout challenge →](https://artyx71.github.io/Artyx71/lab.html#css)
 
 **[ARTYX](https://artyx71.github.io/ARTYX/) · Interactive WebGL portfolio**  
-Explore a shipwreck 115 metres below the surface in a browser-based dive. [Watch the demo](https://artyx71.github.io/ARTYX/work/artyx/#showreel-heading) · [Read the technical case study](https://artyx71.github.io/ARTYX/work/artyx/) · [Source](https://github.com/Artyx71/ARTYX)
+Dive past a humpback whale, enter a shipwreck or follow the seafloor to 115 metres. [Showreel](https://artyx71.github.io/ARTYX/work/artyx/#showreel-heading) · [Source](https://github.com/Artyx71/ARTYX)
 
-**EIRONA · Language learning · Private alpha**  
-I’m building an Ossetian course with interactive lessons, a personal dictionary and spaced review. The React client uses a typed OpenAPI contract with a Rust API. I test interrupted lessons, progress recovery and repeat submissions with Playwright.
-
-**[RustTranslate](https://github.com/Artyx71/RustTranslate) · The Rust Programming Language in Russian**  
-I built a searchable, 111-page Russian edition with Astro and Starlight, drawing on the [rust-lang-ru translation](https://github.com/rust-lang-ru/book). The site saves reading progress locally. A script flags changes to the English original for editorial review.
+| [![Humpback whale under the ice](https://raw.githubusercontent.com/Artyx71/ARTYX/main/docs/readme-media/whale-after.webp)](https://artyx71.github.io/ARTYX/) | [![Research vessel](https://raw.githubusercontent.com/Artyx71/ARTYX/main/docs/readme-media/ship-after.webp)](https://artyx71.github.io/ARTYX/) | [![The rift](https://raw.githubusercontent.com/Artyx71/ARTYX/main/docs/readme-media/rift-after.webp)](https://artyx71.github.io/ARTYX/) |
+| :---: | :---: | :---: |
+| 10 m · Ice shelf | 43 m · Shipwreck | 115 m · Rift |
 
 **[ByteDojo](https://github.com/Artyx71/ByteDojo) · Browser terminal**  
-Practice Git recovery, shell navigation and Vim motions in a simulated filesystem. An xterm.js interface turns each scenario into a sequence of verifiable steps.
+Practice Vim, Git and shell navigation in a simulated filesystem. [Play the first five Vim moves →](https://artyx71.github.io/Artyx71/lab.html#vim)
+
+**[RustTranslate](https://github.com/Artyx71/RustTranslate) · Technical publishing**  
+I built a searchable, 111-page Russian edition of *The Rust Programming Language* with local reading progress and upstream change tracking, drawing on the [rust-lang-ru translation](https://github.com/rust-lang-ru/book).
+
+**[Bridge](https://github.com/Artyx71/Bridge) · Developer workflow**  
+A local dashboard for coding tasks with isolated Git worktrees, review checkpoints and recovery after interruption.
+
+**EIRONA · Private project**  
+I’m building an Ossetian language course with interactive lessons, spaced review and progress recovery using React, TypeScript and Rust.
